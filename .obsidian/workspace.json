@@ -57,7 +57,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-tags",
-              "title": "标签"
+              "title": "Tags"
             }
           },
           {
@@ -66,7 +66,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#名詞（めいし，meishi）",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": true,
                 "collapseAll": true,
@@ -74,7 +74,7 @@
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
-              "title": "搜索"
+              "title": "Search"
             }
           },
           {
@@ -87,7 +87,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-bookmark",
-              "title": "书签"
+              "title": "Bookmarks"
             }
           },
           {
@@ -136,8 +136,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 248.70001220703125
   },
   "right": {
     "id": "7beb834bf39893e6",
@@ -212,8 +211,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 406.699951171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -232,17 +230,18 @@
   },
   "active": "9edad9d6d837ba58",
   "lastOpenFiles": [
-    "000.Mea Foreign Languages/欢迎.md",
-    "000.Mea Foreign Languages/Mea Foreign Languages/Mea Foreign Languages.md",
-    "README.md",
+    "001.词类与活用/002ナ形容词/ナ形容词.md",
     "001.词类与活用/001名词/名词.md",
+    "000.Mea Foreign Languages/Mea Foreign Languages/Mea Foreign Languages.md",
+    "000.Mea Foreign Languages/欢迎.md",
+    "README.md",
+    "Untitled.base",
     "未命名 1.base",
     "未命名.base",
     "000.Japanese《日语》/欢迎.md",
     "002.助词/001格助词/格助词.md",
     "coding.md",
     "AI.md",
-    "001.词类与活用/002ナ形容词/ナ形容词.md",
     "001.词类与活用/004动词/动词.md",
     "001.词类与活用/词类与活用作业.md",
     "002.助词/003副助词/副助词.md",
@@ -259,7 +258,6 @@
     "005.疑问词/疑问词/疑问词.md",
     "005.疑问词/疑问词/疑问词解答.md",
     "003.助动词/助动词/助动词.md",
-    "003.助动词/ない (否定助动词)/ない (否定助动词).md",
     "003.助动词/助动词",
     "001.词类与活用/名词/未命名",
     "010.功能用语·句型/功能用语·句型/003.请求·劝诱·命令·禁止·许可·愿望·能力等",
@@ -267,7 +265,6 @@
     "010.功能用语·句型/功能用语·句型/001.时间·场合·经历·变化·样子·决定·原因等",
     "011.待遇表现/004.敬语表达——礼貌语",
     "011.待遇表现/003.敬语表达——谦让语",
-    "011.待遇表现/002.敬语表达——尊敬语",
     "未命名.canvas"
   ]
 }
