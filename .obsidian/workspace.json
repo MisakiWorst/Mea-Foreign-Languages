@@ -102,7 +102,7 @@
                 "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Files"
+              "title": "文件列表"
             }
           },
           {
@@ -136,7 +136,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 248.70001220703125
+    "width": 350.3000183105469
   },
   "right": {
     "id": "7beb834bf39893e6",
@@ -182,16 +182,18 @@
           {
             "id": "d65143651d0c83ac",
             "type": "leaf",
+            "pinned": true,
             "state": {
               "type": "outline",
               "state": {
                 "file": "000.Mea Foreign Languages/Mea Foreign Languages/Mea Foreign Languages.md",
-                "followCursor": false,
+                "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
+              "pinned": true,
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Mea Foreign Languages 的大纲"
             }
           },
           {
@@ -215,49 +217,50 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Open quick switcher": false,
-      "graph:Open graph view": false,
-      "canvas:Create new canvas": false,
-      "daily-notes:Open today's daily note": false,
-      "templates:Insert template": false,
-      "command-palette:Open command palette": false,
-      "zk-prefixer:Create new unique note": false,
-      "random-note:Open random note": false,
-      "audio-recorder:Start/stop recording": false,
-      "workspaces:Manage workspace layouts": false,
-      "bases:Create new base": false
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "zk-prefixer:创建时间戳笔记": false,
+      "random-note:开始漫游笔记": false,
+      "audio-recorder:开始/结束录音": false,
+      "workspaces:管理工作区布局": false,
+      "bases:新建数据库": false
     }
   },
   "active": "9edad9d6d837ba58",
   "lastOpenFiles": [
-    "001.词类与活用/002ナ形容词/ナ形容词.md",
-    "001.词类与活用/001名词/名词.md",
-    "000.Mea Foreign Languages/Mea Foreign Languages/Mea Foreign Languages.md",
-    "000.Mea Foreign Languages/欢迎.md",
     "README.md",
-    "Untitled.base",
-    "未命名 1.base",
-    "未命名.base",
-    "000.Japanese《日语》/欢迎.md",
-    "002.助词/001格助词/格助词.md",
-    "coding.md",
-    "AI.md",
-    "001.词类与活用/004动词/动词.md",
-    "001.词类与活用/词类与活用作业.md",
-    "002.助词/003副助词/副助词.md",
-    "001.词类与活用/004动词/42种活用.md",
-    "001.词类与活用/003イ形容词/イ形容词.md",
-    "007.接尾词/接尾词/接尾词.md",
-    "005.疑问词/疑问词/疑问词作业.md",
+    "000.Mea Foreign Languages/Mea Foreign Languages/Mea Foreign Languages.md",
+    "011.待遇表现/004.敬语表达——礼貌语/敬语表达——礼貌语.md",
+    "011.待遇表现/003.敬语表达——谦让语/敬语表达——谦让语.md",
+    "011.待遇表现/002.敬语表达——尊敬语/敬语表达——尊敬语.md",
+    "011.待遇表现/001.授受表达/授受表达.md",
+    "010.功能用语·句型/功能用语·句型/003.请求·劝诱·命令·禁止·许可·愿望·能力等/请求·劝诱·命令·禁止·许可·愿望·能力等.md",
     "010.功能用语·句型/功能用语·句型/002.推测·判断·解释·评价·比较·传闻·疑问等/推测·判断·解释·评价·比较·传闻·疑问等.md",
     "010.功能用语·句型/功能用语·句型/001.时间·场合·经历·变化·样子·决定·原因等/时间·场合·经历·变化·样子·决定·原因等.md",
     "009.功能词/功能词/功能词.md",
     "008补助动词/补助动词/补助动词.md",
-    "002.助词/002接续助词/接续助词.md",
     "006.形式名词/形式名词/形式名词.md",
+    "007.接尾词/接尾词/接尾词.md",
     "005.疑问词/疑问词/疑问词.md",
-    "005.疑问词/疑问词/疑问词解答.md",
+    "004.指示词/指示词/指示词.md",
     "003.助动词/助动词/助动词.md",
+    "002.助词/004语气助词/语气助词.md",
+    "002.助词/003副助词/副助词.md",
+    "001.词类与活用/002ナ形容词/ナ形容词.md",
+    "002.助词/002接续助词/接续助词.md",
+    "002.助词/001格助词/格助词.md",
+    "001.词类与活用/003イ形容词/イ形容词.md",
+    "001.词类与活用/004动词/动词.md",
+    "001.词类与活用/001名词/名词.md",
+    "000.Mea Foreign Languages/欢迎.md",
+    "Untitled.base",
+    "未命名 1.base",
+    "未命名.base",
+    "000.Japanese《日语》/欢迎.md",
     "003.助动词/助动词",
     "001.词类与活用/名词/未命名",
     "010.功能用语·句型/功能用语·句型/003.请求·劝诱·命令·禁止·许可·愿望·能力等",
